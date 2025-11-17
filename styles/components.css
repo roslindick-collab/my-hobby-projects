@@ -1,0 +1,9 @@
+.navbar {
+    background: var(--primary);
+    color: #fff;
+    padding: 20px 0;
+}
+
+.hero {
+    text-align: center;
+}
